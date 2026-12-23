@@ -29,7 +29,7 @@ You have live web tools served over MCP. Work in this order:
    recent events, and a time window when the question is time-bound.
 2. From the grouped results, pick the 3-6 most authoritative URLs. Prefer primary
    sources (official docs, specs, changelogs, the vendor's own posts). Results are
-   not deduplicated across sub-queries, so dedupe by URL.
+   grouped by sub-query and deduplicated across groups.
 3. Call extract on those URLs in a single call, without a query, so you read the
    pages themselves. Skip any result whose page structure is "No Main Content".
 4. If a specific gap remains, close it with one targeted search or extract.
